@@ -1,0 +1,10 @@
+# SQL Server / SSMS
+*.bak
+*.ldf
+*.mdf
+*.ndf
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
